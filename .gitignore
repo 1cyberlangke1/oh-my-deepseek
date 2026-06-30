@@ -1,0 +1,10 @@
+tmp/
+.claude/
+.playwright-mcp/
+.sisyphus/
+CLAUDE.md
+AGENTS.md
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
